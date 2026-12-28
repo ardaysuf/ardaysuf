@@ -22,6 +22,8 @@
 | [Restaurant Automation](https://github.com/ardaysuf/restaurant_automation) | Desktop app for tables, orders and menu management | C#, Windows Forms |
 | [Tokenizer](https://github.com/ardaysuf/tokenizer) | Lexical analyzer that classifies source code lexemes into token types | Java, SQL Server |
 
+Smaller projects: [Sudoku Solver](https://github.com/ardaysuf/sudoku-solver) · [PDF Reader](https://github.com/ardaysuf/pdf-reader) · [Travel App UI](https://github.com/ardaysuf/design2) · [WhatsApp Message Sender](https://github.com/ardaysuf/whatsapp-message-sender)
+
 <h3 align="left">Team projects I contributed to:</h3>
 
 | Project | What it does | Built with |
