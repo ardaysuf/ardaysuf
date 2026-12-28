@@ -23,7 +23,8 @@ I like learning by building, whether that means wiring up a car, simulating high
 | :-- | :-- |
 | 🔌 **Embedded systems and IoT** | [Bluetooth RC Car](https://github.com/ardaysuf/bluetooth-rc-car) with Arduino, L298N and Proteus |
 | 🚑 **Simulation and smart transport** | [Dynamic Ambulance Corridor](https://github.com/ardaysuf/dt-dvc-ambulance-corridor) with SUMO and Python |
-| 🛡️ **Mobile security** | [SMS-Filtering](https://github.com/TahaBahadir1/SMS-Filtering), an on-device filter for unwanted messages *(team project)* |
+| 🛡️ **Cybersecurity** | [IOC Firewall Manager](https://github.com/ardaysuf/ioc-firewall-manager) with Python, PySide6 and SQL Server |
+| ✉️ **Mobile security** | [SMS-Filtering](https://github.com/TahaBahadir1/SMS-Filtering), an on-device filter for unwanted messages *(team project)* |
 | 🧩 **Backend and resilience** | [ResiliEngine](https://github.com/blosny/ResiliEngine), a chaos engineering platform *(team project)* |
 | 🖥️ **Desktop apps** | [Restaurant Automation](https://github.com/ardaysuf/restaurant-automation) with C# and Windows Forms |
 | ⚙️ **Languages and algorithms** | [Tokenizer](https://github.com/ardaysuf/tokenizer) and [Sudoku Solver](https://github.com/ardaysuf/sudoku-solver) in Java |
