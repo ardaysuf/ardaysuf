@@ -5,13 +5,29 @@
 
 - 🌱 I’m currently learning **C, C++, Embedded Systems, and IoT**
 
-- 👯 I’m looking to collaborate on **Embedded Systems or Digital Twin projectsoT**
+- 👯 I’m looking to collaborate on **Embedded Systems or Digital Twin projects**
 
 - 🤝 I’m looking for help with **Advanced STM32 development and Quantum Programming**
 
 - 💬 Ask me about **Arduino, ESP32, or Python basics**
 
 - 📫 How to reach me **ardayusufoztemur@gmail.com**
+
+<h3 align="left">Featured projects:</h3>
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [Dynamic Ambulance Corridor](https://github.com/ardaysuf/dt-dvc-ambulance-corridor) | Decision-table based controller that opens a corridor for ambulances on highways, compared with three baselines in simulation | Python, SUMO |
+| [Bluetooth RC Car](https://github.com/ardaysuf/bluetooth_rc_car_project) | Bluetooth-controlled car with a full Proteus simulation | Arduino, C++ |
+| [Restaurant Automation](https://github.com/ardaysuf/restaurant_automation) | Desktop app for tables, orders and menu management | C#, Windows Forms |
+| [Tokenizer](https://github.com/ardaysuf/tokenizer) | Lexical analyzer that classifies source code lexemes into token types | Java, SQL Server |
+
+<h3 align="left">Team projects I contributed to:</h3>
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [SMS-Filtering](https://github.com/TahaBahadir1/SMS-Filtering) | Classifies unwanted SMS messages on the device, without sending their content to a server | Kotlin, Spring Boot, Python |
+| [ResiliEngine](https://github.com/blosny/ResiliEngine) | AI-assisted chaos engineering platform for microservices | NestJS, React, FastAPI |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
