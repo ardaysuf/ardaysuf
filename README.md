@@ -1,43 +1,64 @@
-<h1 align="center">Hi 👋, I'm Arda Yusuf Öztemür</h1>
-<h3 align="center">Computer Engineering Student at Fırat University</h3>
-
-- 🔭 I’m currently working on **IoT-Based Smart Medication Tracker using ESP32**
-
-- 🌱 I’m currently learning **C, C++, Embedded Systems, and IoT**
-
-- 👯 I’m looking to collaborate on **Embedded Systems or Digital Twin projects**
-
-- 🤝 I’m looking for help with **Advanced STM32 development and Quantum Programming**
-
-- 💬 Ask me about **Arduino, ESP32, or Python basics**
-
-- 📫 How to reach me **ardayusufoztemur@gmail.com**
-
-<h3 align="left">Featured projects:</h3>
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [Dynamic Ambulance Corridor](https://github.com/ardaysuf/dt-dvc-ambulance-corridor) | Decision-table based controller that opens a corridor for ambulances on highways, compared with three baselines in simulation | Python, SUMO |
-| [Bluetooth RC Car](https://github.com/ardaysuf/bluetooth_rc_car_project) | Bluetooth-controlled car with a full Proteus simulation | Arduino, C++ |
-| [Restaurant Automation](https://github.com/ardaysuf/restaurant_automation) | Desktop app for tables, orders and menu management | C#, Windows Forms |
-| [Tokenizer](https://github.com/ardaysuf/tokenizer) | Lexical analyzer that classifies source code lexemes into token types | Java, SQL Server |
-
-Smaller projects: [Sudoku Solver](https://github.com/ardaysuf/sudoku-solver) · [PDF Reader](https://github.com/ardaysuf/pdf-reader) · [Travel App UI](https://github.com/ardaysuf/design2) · [WhatsApp Message Sender](https://github.com/ardaysuf/whatsapp-message-sender)
-
-<h3 align="left">Team projects I contributed to:</h3>
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [SMS-Filtering](https://github.com/TahaBahadir1/SMS-Filtering) | Classifies unwanted SMS messages on the device, without sending their content to a server | Kotlin, Spring Boot, Python |
-| [ResiliEngine](https://github.com/blosny/ResiliEngine) | AI-assisted chaos engineering platform for microservices | NestJS, React, FastAPI |
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ardayusufoztemur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ardayusufoztemur" height="30" width="40" /></a>
-<a href="https://instagram.com/ardayusufoztemur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ardayusufoztemur" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/banner.svg" alt="Arda Yusuf Öztemür, Computer Engineering Student at Fırat University" width="100%">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ardayusufoztemur"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:ardayusufoztemur@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://instagram.com/ardayusufoztemur"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-![snake svg](https://raw.githubusercontent.com/ardaysuf/ardaysuf/output/github-contribution-grid-snake.svg)
+## About me
+
+I like learning by building, whether that means wiring up a car, simulating highway traffic or writing a backend service. I enjoy moving between hardware and software, and I pick projects that teach me something new.
+
+- 🔭 Working on an **IoT-based smart medication tracker** with ESP32
+- 🌱 Learning **embedded systems, advanced STM32 development and quantum programming**
+- 🤝 Open to collaborating on **embedded systems and digital twin** projects
+- 💬 Ask me about **Arduino, ESP32 or Python basics**
+
+## What I explore
+
+| Area | What I have worked on |
+| :-- | :-- |
+| 🔌 **Embedded systems and IoT** | [Bluetooth RC Car](https://github.com/ardaysuf/bluetooth-rc-car) with Arduino, L298N and Proteus |
+| 🚑 **Simulation and smart transport** | [Dynamic Ambulance Corridor](https://github.com/ardaysuf/dt-dvc-ambulance-corridor) with SUMO and Python |
+| 🛡️ **Mobile security** | [SMS-Filtering](https://github.com/TahaBahadir1/SMS-Filtering), an on-device filter for unwanted messages *(team project)* |
+| 🧩 **Backend and resilience** | [ResiliEngine](https://github.com/blosny/ResiliEngine), a chaos engineering platform *(team project)* |
+| 🖥️ **Desktop apps** | [Restaurant Automation](https://github.com/ardaysuf/restaurant-automation) with C# and Windows Forms |
+| ⚙️ **Languages and algorithms** | [Tokenizer](https://github.com/ardaysuf/tokenizer) and [Sudoku Solver](https://github.com/ardaysuf/sudoku-solver) in Java |
+| 📱 **Mobile interfaces** | [Travel App UI](https://github.com/ardaysuf/travel-app-ui) and [Travel Booking UI](https://github.com/ardaysuf/travel-booking-ui) with React Native |
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ardaysuf/bluetooth-rc-car"><img src="assets/bluetooth-rc-car.jpg" alt="Bluetooth RC car built with an Arduino Uno" width="100%"></a>
+      <h3><a href="https://github.com/ardaysuf/bluetooth-rc-car">Bluetooth RC Car</a></h3>
+      <p>Designed and tested in Proteus, then built with an Arduino Uno and an L298N motor driver.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ardaysuf/dt-dvc-ambulance-corridor"><img src="assets/ambulance-corridor.png" alt="An ambulance moving through simulated highway traffic" width="100%"></a>
+      <h3><a href="https://github.com/ardaysuf/dt-dvc-ambulance-corridor">Dynamic Ambulance Corridor</a></h3>
+      <p>A decision-table controller that opens a corridor for ambulances, compared with three baselines in SUMO.</p>
+    </td>
+  </tr>
+</table>
+
+## Tech stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,kotlin,cs,js,ts,bash" alt="C, C++, Python, Java, Kotlin, C#, JavaScript, TypeScript, Bash">
+
+**Hardware, frameworks and tools**
+
+<img src="https://skillicons.dev/icons?i=arduino,dotnet,spring,nestjs,react,docker,postgres,git,github" alt="Arduino, .NET, Spring, NestJS, React Native, Docker, PostgreSQL, Git, GitHub">
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardaysuf/ardaysuf/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ardaysuf/ardaysuf/output/github-contribution-grid-snake.svg" alt="Contribution graph drawn as a snake animation" width="100%">
+</picture>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Arda Yusuf Öztemür</title>
+  <desc id="d">Computer Engineering Student. Embedded systems, software and simulation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#10263a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#7dd3c8" opacity=".13"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .trace { fill: none; stroke: #2b5563; stroke-width: 2.5; stroke-linejoin: round; }
+    .signal { fill: none; stroke: #5eead4; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 26 574; animation: run 6s linear infinite; }
+    .s2 { animation-delay: -2s; } .s3 { animation-delay: -3.4s; } .s4 { animation-delay: -4.8s; }
+    @keyframes run { from { stroke-dashoffset: 600; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <g class="trace">
+      <path id="a" d="M930 122H860L816 78V0"/>
+      <path d="M930 160H830L770 220V320"/>
+      <path d="M930 198H880L846 232V320"/>
+      <path d="M968 84V0"/>
+      <path d="M1006 84V46L1052 0"/>
+      <path d="M968 236V320"/>
+      <path d="M1006 236V276L1050 320"/>
+      <path d="M1044 122H1112L1150 84H1200"/>
+      <path d="M1044 160H1200"/>
+      <path d="M1044 198H1102L1146 242H1200"/>
+    </g>
+    <path class="signal" d="M930 122H860L816 78V0"/>
+    <path class="signal s2" d="M930 160H830L770 220V320"/>
+    <path class="signal s3" d="M1044 122H1112L1150 84H1200"/>
+    <path class="signal s4" d="M1044 198H1102L1146 242H1200"/>
+
+    <rect x="930" y="84" width="114" height="152" rx="12" fill="#0b1220" stroke="#5eead4" stroke-width="2.5"/>
+    <circle cx="948" cy="102" r="4" fill="#5eead4"/>
+    <text x="987" y="172" font-size="34" font-weight="700" fill="#e6f4f1" text-anchor="middle">AY</text>
+
+    <text x="70" y="146" font-size="56" font-weight="700" fill="#f4faf9">Arda Yusuf Öztemür</text>
+    <text x="72" y="192" font-size="25" fill="#a9c6cc">Computer Engineering Student at Fırat University</text>
+    <text x="72" y="238" font-size="21" font-weight="600" fill="#5eead4">Embedded systems, software and simulation</text>
+  </g>
+</svg>
